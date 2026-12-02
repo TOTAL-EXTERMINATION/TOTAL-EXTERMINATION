@@ -1,7 +1,7 @@
 <p align="center">⊹₊˚‧︵‿. ₊⊱·  ༒︎  ·⊰₊. ‿︵‧˚₊⊹</p>
 
 
-<p align="center"><img width="400" height="400" alt="Untitled33_20260926192035" src="https://github.com/user-attachments/assets/b9d3a12a-b982-4afa-b720-b8d999a7550e" /></p>
+<p align="center"><img width="250" height="250" alt="Untitled33_20260926192035" src="https://github.com/user-attachments/assets/b9d3a12a-b982-4afa-b720-b8d999a7550e" /></p>
 
 <p align="center">" ꜱᴛʀɪᴘ ᴛʜᴇᴍ ᴅᴏᴡɴ ᴛᴏ ᴀꜱʜ ᴀɴᴅ ʙᴏɴᴇ ᴡʜɪʟᴇ ꜱɪᴛᴛɪɴɢ ᴏɴ ʏᴏᴜʀ ɪʀᴏɴ ᴛʜʀᴏɴᴇ . "</p>
 
