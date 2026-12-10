@@ -60,4 +60,6 @@
 
 <p align="center"><img width="350" height="18" alt="Screenshot 2026-11-24 at 7 25 02 PM" src="https://github.com/user-attachments/assets/a62e72da-f380-4e71-8860-996008a6904a" /></p>
 
+<p align="center"><img width="365" height="35" alt="Screenshot 2026-12-10 at 1 03 30 PM" src="https://github.com/user-attachments/assets/c00cea7a-5863-44ee-a776-fb238af55864" /></p>
+
 <p align="center">𝙰𝙻𝙻 𝙰𝚁𝚃𝚆𝙾𝚁𝙺𝚂 𝙾𝙽 𝚃𝙷𝙸𝚂 𝙿𝙰𝙶𝙴 𝙶𝙾𝙴𝚂 𝚃𝙾 @OffFenwick 𝙾𝙽 𝚃𝚆𝚃 𝙶𝙾 𝙲𝙷𝙴𝙲𝙺 𝚃𝙷𝙴𝙼 𝙾𝚄𝚃 𝚃𝙷𝙴𝚈𝚁𝙴 𝙿𝙴𝙰𝙺 𝙼𝙴𝙳𝙸𝙰𝚂.</p>
