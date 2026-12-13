@@ -71,7 +71,7 @@
 
 <p align="center">𖣯 ,, 🍷𝅄 ︵【 ᴍᴇɴᴛɪᴏɴꜱ 】︰ꜰᴇᴇʟ ꜰʀᴇᴇ ᴛᴏ ᴘɪɴɢ/ ᴛᴀɢ + ᴀꜱᴋ ᴛᴏ ᴠᴇɴᴛ  ꒱ ✦ഒ  ๋</p>
 
-<p align="center">𖣯 ,, <img width="20" height="20" alt="f3h8on" src="https://github.com/user-attachments/assets/88ffef1d-0d24-4e7c-b278-d7f80adb4a4d" /> ︵【 ᴀɪ ᴜꜱᴀɢᴇ 】︰. ᴅᴏɴ'ᴛ ᴀʀɢᴜᴇ ᴡɪᴛʜ ᴍᴇ , ʏᴏᴜ ꜱʜᴏᴜʟᴅ ᴋɴᴏᴡ ɪᴛꜱ ɪᴍᴘᴀᴄᴛ  ꒱ ✦ഒ  ๋</p>
+<p align="center">✦</p>
 
 <p align="center">⊹  ⁺ 　﹒　 ⁺ ﹒　　⁺ 　﹒ ⊹ 　 ﹒ 　⁺ 　﹒ ⊹</p>
 
