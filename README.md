@@ -20,7 +20,7 @@
 
 <p align="center">༉‧₊︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶!˚.</p>
 
-<p align="center"><img width="500" height="279" alt="54ebfae190b364bece49bae134c71497" src="https://github.com/user-attachments/assets/bad95578-e608-420e-afdb-52c196dd2d64" /></p>
+<p align="center"><img width="650" height="259" alt="54ebfae190b364bece49bae134c71497" src="https://github.com/user-attachments/assets/bad95578-e608-420e-afdb-52c196dd2d64" /></p>
 
 <p align="center">" ʏᴏᴜ’ʟʟ ʙᴇ ꜱᴏʀʀʏ ... ᴏɴ ʏᴏᴜʀ ᴋɴᴇᴇꜱ ; ᴇɴᴛʜʀᴀʟʟᴇᴅ ᴛᴏ ᴍᴇ , ʟᴀʏ ᴅᴏᴡɴ ʏᴏᴜʀ ʜᴇᴀᴅ ᴛᴏ ʙʟᴇᴇᴅ . "</p>
 
