@@ -20,7 +20,7 @@
 
 <p align="center">༉‧₊︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶!˚.</p>
 
-<p align="center"><img width="700" height="259" alt="54ebfae190b364bece49bae134c71497" src="https://github.com/user-attachments/assets/bad95578-e608-420e-afdb-52c196dd2d64" /></p>
+<p align="center"><img width="650" height="259" alt="54ebfae190b364bece49bae134c71497" src="https://github.com/user-attachments/assets/bad95578-e608-420e-afdb-52c196dd2d64" /></p>
 
 <p align="center">" ʏᴏᴜ’ʟʟ ʙᴇ ꜱᴏʀʀʏ ... ᴏɴ ʏᴏᴜʀ ᴋɴᴇᴇꜱ ; ᴇɴᴛʜʀᴀʟʟᴇᴅ ᴛᴏ ᴍᴇ , ʟᴀʏ ᴅᴏᴡɴ ʏᴏᴜʀ ʜᴇᴀᴅ ᴛᴏ ʙʟᴇᴇᴅ . "</p>
 
@@ -44,7 +44,7 @@
 
 <p align="center">༉‧₊︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶!˚.</p>
 
-<p align="center"><img width="2289" height="1067" alt="IMG_6474" src="https://github.com/user-attachments/assets/75edff9d-5dd2-4490-ae87-988ccda7b2bd" /></p>
+<p align="center"><img width="600" height="290" alt="IMG_6474" src="https://github.com/user-attachments/assets/75edff9d-5dd2-4490-ae87-988ccda7b2bd" /></p>
 
 
 <p align="center">╰ <img width="20" height="20" alt="IMG_4274" src="https://github.com/user-attachments/assets/496c9865-5236-471f-814b-f9e83b334113" /> 𝙻𝙲 ⸝ ﹕G867621489 [ 𝙾𝙽 𝙷𝙸𝙰𝚃𝚄𝚂 ]</p>
