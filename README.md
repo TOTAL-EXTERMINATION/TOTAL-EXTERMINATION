@@ -12,7 +12,7 @@
 
 <p align="center">ʜᴇ / ʜɪᴍ - ( ꜱᴛʀɪᴄᴛʟʏ ) ✦ ⋆.˚</p>
 
-<p align="center">✪ ␥  17 + ᴄɴ / ᴇɴɢ + ᴛᴛɢꜱ ᴜꜱᴇʀ .𖥔 ݁ 🩸˖</p>
+<p align="center">✪ ␥  17 + ᴄɴ / ᴇɴɢ + ᴛᴛɢꜱ ᴜꜱᴇʀ + ɢᴍᴛ +8 .𖥔 ݁ 🩸˖</p>
 
 <p align="center">☆⋆｡ <img width="20" height="20" alt="xoiivq" src="https://github.com/user-attachments/assets/647ab8dc-32d7-4531-8642-c814090aedb3" /> ɪɴᴛᴘ + 8ᴡ9 , 836  𖦹 ⋆←</p>
 
@@ -46,6 +46,31 @@
 
 <p align="center">`<img width="20" height="20" alt="IMG_4274" src="https://github.com/user-attachments/assets/9e7e1934-2ff0-4515-914d-fad71916ceeb" /> 007𝚗7 𝚒𝚜 𝚊 𝚑𝚒𝚐𝚑 𝚔𝚒𝚗 𝚘𝚏 𝚖𝚒𝚗𝚎 , 𝙸 𝙰𝙼 𝙽𝙾𝚃 𝚈𝙾𝚄𝚁 𝙵𝙰𝚃𝙷𝙴𝚁 . 𝚃𝙷𝙰𝙽𝙺 𝚈𝙾𝚄 . </p>
  
+<p align="center">⊹  ⁺ 　﹒　 ⁺ ﹒　　⁺ 　﹒ ⊹ 　 ﹒ 　⁺ 　﹒ ⊹</p>
+
+<p align="center">༉‧₊︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶!˚.</p>
+
+<p align="center">" ɪ ꜱᴜɢɢᴇꜱᴛ ʏᴏᴜ ᴛᴀᴋᴇ ᴀ ᴍɪɴᴜᴛᴇ , ᴛᴏ ᴛʜɪɴᴋ ᴀʙᴏᴜᴛ ʏᴏᴜʀ ᴄʜᴏɪᴄᴇꜱ... ɪ ᴅᴏɴ'ᴛ ᴡᴀɴᴛ ᴍʏ ᴅɪɴɴᴇʀ ᴛᴏ ᴠᴇɴᴛ ! "</p>
+
+<p align="center">✦</p>
+
+<p align="center">  ๋␥ ៶៸ ⊹ 𝙱𝚈𝙸 ( 𝚂 )  ๋  ⛩️ ױ ♡ ๋</p>
+
+<p align="center">𖣯 ,, 🍷𝅄 ︵【 ꜱᴇɴꜱɪᴛɪᴠɪᴛʏ 】︰. ɪ ᴄᴀɴ ʙᴇ ʙʟᴜɴᴛ ᴀɴᴅ ꜱᴜᴄʜ + ɪ ᴍᴀᴋᴇ ᴋᴍꜱ ᴊᴏᴋᴇꜱ , ɪꜰ ʏᴏᴜ'ʀᴇ ꜱᴇɴꜱɪᴛɪᴠᴇ ɪᴡᴄ ᴏʀ ᴅɴɪ  ꒱ ✦ഒ  ๋</p>
+
+<p align="center">𖣯 ,, <img width="20" height="20" alt="f3h8on" src="https://github.com/user-attachments/assets/e6644fda-4bf9-40c9-a743-7549c5616f88" /> ︵【 ᴛᴇxᴛꜱ 】︰ꜱᴄʀᴇᴇɴ ʀᴇᴀᴅɪɴɢ ᴀɢɢʀᴇꜱꜱɪᴠᴇ ᴛʏᴘɪɴɢ Qᴜɪʀᴋꜱ, ᴀꜱᴋ ᴍᴇ ᴛᴏ ʀᴇᴘᴇᴀᴛ ɪꜰ ᴜɴᴄʟᴇᴀʀ  ꒱ ✦ഒ  ๋</p>
+
+<p align="center">𖣯 ,, 🍷𝅄 ︵【 ᴛᴏɴᴇ 】︰ɪ ꜱᴡᴇᴀʀ ᴀ ʟᴏᴛ + ɪ'ᴍ ᴠᴇʀʏ ꜰᴏᴍᴏ + ᴄᴀɴ ʙᴇ ᴠᴇʀʏ ᴇɢᴏɪꜱᴛɪᴄᴀʟ  ꒱ ✦ഒ  ๋</p>
+
+<p align="center">𖣯 ,, <img width="20" height="20" alt="f3h8on" src="https://github.com/user-attachments/assets/88ffef1d-0d24-4e7c-b278-d7f80adb4a4d" /> ︵【 ᴋɪɴɴɪɴɢ 】︰. ɪ ʜᴀᴠᴇ ᴀ ʜɪɢʜ ᴋɪɴ ᴏꜰ 007ɴ7 ` ᴍᴀᴛᴛʜɪᴀꜱ ` ɪᴛʀᴀᴘᴘᴇᴅ , ᴅᴏ ɪᴡᴇᴄ + ꜱʜɪᴘꜱ ᴅɴɪ ꒱ ✦ഒ  ๋</p>
+
+<p align="center">` ! ɪɴ ꜱᴘɪᴛᴇ ᴏꜰ ɪᴛ , ɪ ᴍᴀʏ ᴀʟꜱᴏ ꜱᴛʀᴀɪɢʜᴛ ᴜᴘ ɴᴏᴛ ɪɴᴛ/ ʙʟᴏᴄᴋ ʏᴏᴜ , ᴅᴏɴ'ᴛ ᴛᴀᴋᴇ ɪᴛ ᴛᴏ ʜᴇᴀʀᴛ . 
+<p align="center">` ! ᴡᴇ ʜᴏʟᴅ ᴠᴇʀʏ ʜɪɢʜ ʀᴇɢᴀʀᴅꜱ ꜰᴏʀ ᴏᴜʀꜱᴇʟᴠᴇꜱ .` ⭑ 。</p>
+
+<p align="center">𖣯 ,, 🍷𝅄 ︵【 ᴍᴇɴᴛɪᴏɴꜱ 】︰ꜰᴇᴇʟ ꜰʀᴇᴇ ᴛᴏ ᴘɪɴɢ/ ᴛᴀɢ + ᴀꜱᴋ ᴛᴏ ᴠᴇɴᴛ  ꒱ ✦ഒ  ๋</p>
+
+<p align="center">𖣯 ,, <img width="20" height="20" alt="f3h8on" src="https://github.com/user-attachments/assets/88ffef1d-0d24-4e7c-b278-d7f80adb4a4d" /> ︵【 ᴀɪ ᴜꜱᴀɢᴇ 】︰. ᴅᴏɴ'ᴛ ᴀʀɢᴜᴇ ᴡɪᴛʜ ᴍᴇ , ʏᴏᴜ ꜱʜᴏᴜʟᴅ ᴋɴᴏᴡ ɪᴛꜱ ɪᴍᴘᴀᴄᴛ  ꒱ ✦ഒ  ๋</p>
+
 <p align="center">⊹  ⁺ 　﹒　 ⁺ ﹒　　⁺ 　﹒ ⊹ 　 ﹒ 　⁺ 　﹒ ⊹</p>
 
 <p align="center">༉‧₊︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶!˚.</p>
