@@ -8,7 +8,7 @@
 
 <p align="center">✦</p>
 
-<p align="center"><img width="20" height="20" alt="IMG_5105" src="https://github.com/user-attachments/assets/b109c1a3-5552-4c09-aea7-903a8219bda4" /> ֶָ ๋࣭ ⭑ 𝙴𝚇𝙾𝚁 / 𝚂𝙴𝚅 / 𝙴𝙶𝙾 ( 𝚓𝚘𝚔𝚒𝚗𝚐𝚕𝚢 ) ᶻ 𝗓 𐰁</p>
+<p align="center"><img width="20" height="20" alt="IMG_5105" src="https://github.com/user-attachments/assets/b109c1a3-5552-4c09-aea7-903a8219bda4" /> ֶָ ๋࣭ ⭑ 𝙴𝚇𝙾𝚁 / 𝚂𝙴𝚅 / 𝙴𝙶𝙾 ( 𝚓𝚘𝚔𝚒𝚗𝚐𝚕𝚢 ) + 𝙰𝚅𝙾𝙸𝙳 𝙽𝙸𝙲𝙺𝙽𝙰𝙼𝙴𝚂 . ᶻ 𝗓 𐰁</p>
 
 <p align="center">ʜᴇ / ʜɪᴍ - ( ꜱᴛʀɪᴄᴛʟʏ ) ✦ ⋆.˚</p>
 
