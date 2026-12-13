@@ -44,7 +44,7 @@
 
 <p align="center">✦</p>
 
-<p align="center">`<img width="20" height="20" alt="IMG_4274" src="https://github.com/user-attachments/assets/9e7e1934-2ff0-4515-914d-fad71916ceeb" /> 007𝚗7 𝚒𝚜 𝚊 𝚑𝚒𝚐𝚑 𝚔𝚒𝚗 𝚘𝚏 𝚖𝚒𝚗𝚎 , 𝙸 𝙰𝙼 𝙽𝙾𝚃 𝚈𝙾𝚄𝚁 𝙵𝙰𝚃𝙷𝙴𝚁 . 𝚃𝙷𝙰𝙽𝙺 𝚈𝙾𝚄 . </p>
+<p align="center">`<img width="20" height="20" alt="IMG_4274" src="https://github.com/user-attachments/assets/9e7e1934-2ff0-4515-914d-fad71916ceeb" /> 007𝚗7 𝚒𝚜 𝚊 𝚑𝚒𝚐𝚑 𝚔𝚒𝚗 𝚘𝚏 𝚖𝚒𝚗𝚎 , 𝙸 𝙰𝙼 𝙽𝙾𝚃 𝚈𝙾𝚄𝚁 𝙵𝙰𝚃𝙷𝙴𝚁 . 𝙼𝙸𝙽𝙸𝙼𝙸𝚉𝙴 𝙰𝚂𝚂𝙾𝙲𝙸𝙰𝚃𝙸𝙽𝙶 𝚄𝚂 𝚆𝙸𝚃𝙷 𝙵𝙾𝚁𝚂𝙰𝙺𝙴𝙽 . 𝚃𝙷𝙰𝙽𝙺 𝚈𝙾𝚄 . </p>
  
 <p align="center">⊹  ⁺ 　﹒　 ⁺ ﹒　　⁺ 　﹒ ⊹ 　 ﹒ 　⁺ 　﹒ ⊹</p>
 
