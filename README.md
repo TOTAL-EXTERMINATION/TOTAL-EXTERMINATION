@@ -50,6 +50,8 @@
 
 <p align="center">༉‧₊︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶!˚.</p>
 
+<p align="center"><img width="500" height="281" alt="d310d314fc99e1aedd20294e5cc6c5b1" src="https://github.com/user-attachments/assets/9f0c1e39-20c2-4d30-80bb-e303468fb835" /></p>
+
 <p align="center">" ɪ ꜱᴜɢɢᴇꜱᴛ ʏᴏᴜ ᴛᴀᴋᴇ ᴀ ᴍɪɴᴜᴛᴇ , ᴛᴏ ᴛʜɪɴᴋ ᴀʙᴏᴜᴛ ʏᴏᴜʀ ᴄʜᴏɪᴄᴇꜱ... ɪ ᴅᴏɴ'ᴛ ᴡᴀɴᴛ ᴍʏ ᴅɪɴɴᴇʀ ᴛᴏ ᴠᴇɴᴛ ! "</p>
 
 <p align="center">✦</p>
