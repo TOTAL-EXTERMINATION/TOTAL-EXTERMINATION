@@ -34,7 +34,7 @@
 
 <p align="center">𖣯 ,, <img width="20" height="20" alt="f3h8on" src="https://github.com/user-attachments/assets/e6644fda-4bf9-40c9-a743-7549c5616f88" /> ︵【 ᴛ.ʀ.ᴀ.ꜱ.ʜ. 】︰ᴘᴏʟɪᴛɪᴄꜱ ᴀʀᴇ ᴏɴ ᴛʜɪɴ ɪᴄᴇ, ᴛʜʀᴇᴀᴅ ᴄᴀʀᴇꜰᴜʟʟʏ  ꒱ ✦ഒ  ๋</p>
 
-<p align="center">𖣯 ,, 🍷𝅄 ︵【 ᴅᴏᴜʙʟᴇꜱ 】︰ᴋɪɴꜱ + ꜱᴏꜰᴛ ꜱʜᴀʀɪɴɢ ᴅᴏᴜʙʟᴇꜱ ɪᴡᴄ ᴏʀ ᴅɴɪ ᴄᴏᴍᴘʟᴇᴛᴇʟʏ  ꒱ ✦ഒ  ๋</p>
+<p align="center">𖣯 ,, 🍷𝅄 ︵【 ᴅᴏᴜʙʟᴇꜱ 】︰ᴋɪɴꜱ + ꜱᴏꜰᴛ ꜱʜᴀʀɪɴɢ ᴅᴏᴜʙʟᴇꜱ ɪᴡᴄ ᴏʀ ᴅɴɪ ᴄᴏᴍᴘʟᴇᴛᴇʟʏ . ꜰᴜʟʟ ʟɪꜱᴛ ɪɴ ᴘʀɴꜱ.ᴄᴄ  ꒱ ✦ഒ  ๋</p>
 
 <p align="center">𖣯 ,, <img width="20" height="20" alt="f3h8on" src="https://github.com/user-attachments/assets/88ffef1d-0d24-4e7c-b278-d7f80adb4a4d" /> ︵【 ɢᴜɪʟᴛ ᴛʀɪᴘᴘɪɴɢ 】︰. ,,ᴘᴇᴏᴘʟᴇ ᴡʜᴏ ᴅᴏᴇꜱɴ'ᴛ ᴀᴄᴋɴᴏᴡʟᴇᴅɢᴇ ʙᴏᴜɴᴅᴀʀɪᴇꜱ  ꒱ ✦ഒ  ๋</p>
 
