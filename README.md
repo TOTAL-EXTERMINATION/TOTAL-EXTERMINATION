@@ -28,9 +28,9 @@
 
 <p align="center">✦</p>
 
-<p align="center">  ๋␥ ៶៸ ⊹ ᴘʟꜱ ʀᴇᴀᴅ  ๋  ❌ ױ ♡ ๋</p>
+<p align="center">  ๋␥ ៶៸ ⊹ 𝙳𝙽𝙸 ( 𝚂 )  ๋  ❌ ױ ♡ ๋</p>
 
-<p align="center">𖣯 ,, 🍷𝅄 ︵【 𝙳𝙽𝙸 ( 𝚂 ) 】︰+ 𝙱𝙰𝚂𝙸𝙲 𝙲𝚁𝙸𝚃𝙴𝚁𝙸𝙰  ꒱ ✦ഒ  ๋</p>
+<p align="center">𖣯 ,, 🍷𝅄 ︵【 规 】︰+ 𝙱𝙰𝚂𝙸𝙲 𝙲𝚁𝙸𝚃𝙴𝚁𝙸𝙰  ꒱ ✦ഒ  ๋</p>
 
 <p align="center">𖣯 ,, <img width="20" height="20" alt="f3h8on" src="https://github.com/user-attachments/assets/e6644fda-4bf9-40c9-a743-7549c5616f88" /> ︵【 ᴛ.ʀ.ᴀ.ꜱ.ʜ. 】︰ᴘᴏʟɪᴛɪᴄꜱ ᴀʀᴇ ᴏɴ ᴛʜɪɴ ɪᴄᴇ, ᴛʜʀᴇᴀᴅ ᴄᴀʀᴇꜰᴜʟʟʏ  ꒱ ✦ഒ  ๋</p>
 
